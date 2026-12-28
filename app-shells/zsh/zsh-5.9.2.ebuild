@@ -14,7 +14,7 @@ SLOT="0"
 KEYWORDS="*"
 PATCHES=(
 	"${FILESDIR}/zsh-5.7.1-ncurses_colors.patch"
-	"${FILESDIR}/zsh-5.3-init.d-gentoo.diff"
+	"${FILESDIR}/zsh-5.9.1-init.d-gentoo.patch"
 )
 IUSE="caps debug doc examples gdbm maildir pcre static unicode"
 RDEPEND=">=sys-libs/ncurses-5.1:0=
